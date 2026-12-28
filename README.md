@@ -57,10 +57,10 @@ color_theme="kape"
 
 | Element | Color | Hex |
 |---------|-------|-----|
-| Background | Main | `#060505` |
+| Background | Main | `#0d0c0b` |
 | Foreground | Main | `#d4be98` |
 | Accent | Yellow | `#e7bb5c` |
-| Selection | Dim | `#1e1c1a` |
+| Selection | Dim | `#24221f` |
 | Highlight | Orange | `#c87941` |
 | CPU Usage Start | Green | `#b4c76e` |
 | CPU Usage Mid | Yellow | `#e7bb5c` |
